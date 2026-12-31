@@ -9,6 +9,10 @@ from planner.types import (
     PlanningProblem,
     PlanningResult,
 )
+from planner.spline import QuinticSegment
+from planner.time_optimizer import TimeParameterizer
+from planner.collision import CollisionChecker, point_segment_distance
+from planner.optimizer import DeterministicTrajectoryPlanner
 
 __version__ = "0.1.0"
 __all__ = [
@@ -19,4 +23,9 @@ __all__ = [
     "SphereObstacle",
     "PlanningProblem",
     "PlanningResult",
+    "QuinticSegment",
+    "TimeParameterizer",
+    "CollisionChecker",
+    "point_segment_distance",
+    "DeterministicTrajectoryPlanner",
 ]
