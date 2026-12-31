@@ -1,0 +1,18 @@
+{
+  "num_episodes": 500,
+  "dof": 6,
+  "cycle_rate_hz": 200,
+  "solve_time_ms": {
+    "p50": 36.116166000283556,
+    "p90": 50.76833719949718,
+    "p95": 52.973553150286534,
+    "p99": 64.55703501073003,
+    "max": 76.67787999980646,
+    "mean": 36.95844463800677
+  },
+  "collision_free_rate_pct": 95.8,
+  "constraint_compliance_rate_pct": 100.0,
+  "mean_max_jerk_rad_s3": 23.806184056883318,
+  "mean_trajectory_duration_s": 5.421921060269824,
+  "determinism_verified": true
+}
